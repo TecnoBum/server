@@ -47,9 +47,9 @@
 #banner_enlace=https://apklis.cu/application/Tu.Noticia
 # --------------------------------------------------
 
-titulo=Actualización Disponible
-mensaje=Versión: v9.4.1 
-enlace=https://www.apklis.cu/application/Tu.Noticia
+titulo=
+mensaje=Versión:
+enlace=https:
 
 modal_titulo=Tu Noticia
 modal_mensaje=
