@@ -75,8 +75,8 @@
 # --------------------------------------------------
 
 titulo=Tu Noticia
-mensaje=
-enlace=
+mensaje=Actualización Disponible
+enlace=https://www.apklis.cu/application/Tu.Noticia
 
 
 modal_titulo=Tu Noticia
