@@ -1,4 +1,4 @@
-# Avisos, modal, banner y widgets — Tu Noticia v9.3
+# Avisos, modal, banner, widgets y EL TEMA — Tu Noticia v9.6
 # --------------------------------------------------
 # CÓMO FUNCIONA:
 # - La app revisa este archivo CADA 10 MINUTOS y también cada vez
@@ -15,11 +15,38 @@
 #   Cada usuario puede cerrarla con la X; vuelve a aparecer solo
 #   si cambias el texto. "banner_enlace" es opcional: si pones una
 #   URL, al tocar el banner se abre esa página.
-# - WIDGETS: tarjetas que aparecen arriba de las noticias.
+# - WIDGETS: tarjetas que aparecen arriba de las noticias (todas del
+#   mismo tamaño, 200x140, con puntos y rotación automática).
 #   Pon "si" para activar y "no" (o vacío) para apagar:
-#   widget_clima = clima de hoy en La Habana
-#   widget_tasas = dólar y euro del mercado informal
+#   widget_clima = clima de hoy en la provincia favorita (la estrella
+#     del clima; si no hay favorita, La Habana)
+#   widget_tasas = dólar y euro del mercado informal, con su fecha
 #   widget_efemeride = un hecho de hoy en la historia
+#   widget_titular = el último titular de las noticias (sin internet)
+#   widget_mar = oleaje de hoy en Varadero
+#   widget_cartelera = el próximo programa de Cubavisión hoy
+#   widget_auto = rotación automática del carrusel (si/no; por defecto si)
+#   widget_orden = orden de las tarjetas, separado por comas
+#     (p. ej. clima,tasas,efemeride,titular,mar,cartelera; si falta o
+#     es inválida, se usa ese mismo orden por defecto)
+# - BANNER: banner_color cambia el color del banner superior de la app:
+#   rojo, azul o verde (por defecto rojo).
+# - EL TEMA (nuevo en la 9.6): una sección propia para publicar un
+#   tema con su contenido. Se publica SOLO desde este archivo:
+#   tema_titulo = el título del tema (si está vacío, no hay tema)
+#   tema_contenido = el texto completo del tema. Para los saltos de
+#     línea escribe \n donde quieras partir el párrafo (p. ej.
+#     Primera parte.\nSegunda parte.\nTercera parte.)
+#   tema_fecha = fecha que se muestra bajo el título (opcional;
+#     p. ej. 7 de diciembre de 2026; si la dejas vacía no sale fecha)
+#   tema_enlace = URL opcional: si la pones, en la sección aparece
+#     el botón para abrir esa página (si la dejas vacía no sale).
+#   Para cambiar el tema: cambia el título o el contenido, guarda y
+#   sube el archivo; la app lo lee sola en unos minutos. Para quitar
+#   la sección: vacía tema_titulo y tema_contenido.
+#   La sección "El Tema" sale la PRIMERA en Secciones y con una
+#   tarjeta en la pantalla principal. Si el tema es nuevo, en
+#   Secciones sale marcado con "Nuevo".
 # - Para activar algo: escribe el texto, guarda y sube el archivo
 #   a GitHub. Para pararlo: vacía el campo o pon "no".
 #
@@ -40,26 +67,42 @@
 # --------------------------------------------------
 #
 # EJEMPLO DE MODAL ACTIVO (quita el # de la línea para activarlo):
-#modal_mensaje=¡Ya está disponible la versión 9.3.0 con nuevas secciones!
+#modal_mensaje=¡Ya está disponible la versión 9.6.0 con la sección El Tema!
 # EJEMPLO DE BANNER ACTIVO:
 #banner_titulo=¡Nueva versión disponible!
-#banner_texto=Tu Noticia 9.3.0 ya está en Apklis con secciones nuevas y la IA.
+#banner_texto=Tu Noticia 9.6.0 ya está en Apklis con la sección El Tema y los modales rediseñados.
 #banner_enlace=https://apklis.cu/application/Tu.Noticia
 # --------------------------------------------------
 
-titulo=
+titulo=Tu Noticia
 mensaje=
 enlace=
 
-modal_titulo=¿Tu negocio cabe en tu bolsillo? Con IslaPOS, sí.
-modal_mensaje=IslaPOS es la app de TecnoBum creada para comercios y servicios en Cuba que quieren vender más y perder menos tiempo en papeles.
-modal_boton=Descargar
-modal_enlace=https://is.gd/islaposapk
+
+modal_titulo=Tu Noticia
+modal_mensaje=
+modal_boton=Entendido
+modal_enlace=
+
 
 banner_titulo=
 banner_texto=
 banner_enlace=
 
+
 widget_clima=no
 widget_tasas=no
 widget_efemeride=no
+widget_titular=no
+widget_mar=no
+widget_cartelera=no
+widget_auto=si
+widget_orden=clima,tasas,efemeride,titular,mar,cartelera
+
+
+banner_color=rojo
+
+tema_titulo=Tu Noticia 9.6.0: llega la sección El Tema
+tema_contenido=Desde hoy, Tu Noticia tiene una sección nueva llamada El Tema, donde se publica un tema con su contenido.
+tema_fecha=7 de diciembre de 2026
+tema_enlace=
