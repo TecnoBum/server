@@ -47,9 +47,9 @@
 #banner_enlace=https://apklis.cu/application/Tu.Noticia
 # --------------------------------------------------
 
-titulo=¿Tu negocio cabe en tu bolsillo? Con IslaPOS, sí.
-mensaje=Versión:APK para comercios y servicios en Cuba. Descarga IslaPOS aquí.
-enlace=https:https://is.gd/islaposapk
+titulo=
+mensaje=
+enlace=
 
 modal_titulo=¿Tu negocio cabe en tu bolsillo? Con IslaPOS, sí.
 modal_mensaje=IslaPOS es la app de TecnoBum creada para comercios y servicios en Cuba que quieren vender más y perder menos tiempo en papeles.
