@@ -90,13 +90,13 @@ banner_texto=
 banner_enlace=
 
 
-widget_clima=si
-widget_tasas=si
-widget_efemeride=si
-widget_titular=si
-widget_mar=si
-widget_cartelera=si
-widget_auto=si
+widget_clima=no
+widget_tasas=no
+widget_efemeride=no
+widget_titular=no
+widget_mar=no
+widget_cartelera=no
+widget_auto=no
 widget_orden=clima,tasas,efemeride,titular,mar,cartelera
 
 
