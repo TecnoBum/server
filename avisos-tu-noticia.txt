@@ -67,15 +67,15 @@
 # --------------------------------------------------
 #
 # EJEMPLO DE MODAL ACTIVO (quita el # de la línea para activarlo):
-#modal_mensaje=¡Ya está disponible la versión 9.6.0 con la sección El Tema!
+#modal_mensaje=¡Ya está disponible la versión 9.6.2 con la sección El Tema!
 # EJEMPLO DE BANNER ACTIVO:
 #banner_titulo=¡Nueva versión disponible!
-#banner_texto=Tu Noticia 9.6.0 ya está en Apklis con la sección El Tema y los modales rediseñados.
+#banner_texto=Tu Noticia 9.6.2 ya está en Apklis con la sección El Tema y los modales rediseñados.
 #banner_enlace=https://apklis.cu/application/Tu.Noticia
 # --------------------------------------------------
 
-titulo=Tu Noticia
-mensaje=Actualización Disponible
+titulo=¡Nueva versión disponible!
+mensaje=Tu Noticia 9.6.2 ya está en Apklis
 enlace=https://www.apklis.cu/application/Tu.Noticia
 
 
@@ -90,19 +90,19 @@ banner_texto=
 banner_enlace=
 
 
-widget_clima=no
-widget_tasas=no
-widget_efemeride=no
-widget_titular=no
-widget_mar=no
-widget_cartelera=no
-widget_auto=no
+widget_clima=si
+widget_tasas=si
+widget_efemeride=si
+widget_titular=si
+widget_mar=si
+widget_cartelera=si
+widget_auto=si
 widget_orden=clima,tasas,efemeride,titular,mar,cartelera
 
 
 banner_color=rojo
 
-tema_titulo=Tu Noticia 9.6.0: llega la sección El Tema
+tema_titulo=Tu Noticia 9.6.2: llega la sección El Tema
 tema_contenido=Desde hoy, Tu Noticia tiene una sección nueva llamada El Tema, donde se publica un tema con su contenido.
-tema_fecha=7 de diciembre de 2026
+tema_fecha=9 de diciembre de 2026
 tema_enlace=
