@@ -75,7 +75,7 @@
 # --------------------------------------------------
 
 titulo=¡Nueva versión disponible!
-mensaje=Tu Noticia 9.6.2 ya está en Apklis
+mensaje=Tu Noticia 9.7.1 ya está en Apklis
 enlace=https://www.apklis.cu/application/Tu.Noticia
 
 
