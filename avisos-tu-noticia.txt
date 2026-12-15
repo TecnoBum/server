@@ -102,7 +102,7 @@ widget_orden=clima,tasas,efemeride,titular,mar,cartelera
 
 banner_color=rojo
 
-tema_titulo=Tu Noticia 9.6.2: llega la sección El Tema
-tema_contenido=Desde hoy, Tu Noticia tiene una sección nueva llamada El Tema, donde se publica un tema con su contenido.
-tema_fecha=9 de diciembre de 2026
+tema_titulo=
+tema_contenido=
+tema_fecha=
 tema_enlace=
